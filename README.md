@@ -454,6 +454,12 @@ We welcome contributions! See [CONTRIBUTING.md](./CONTRIBUTING.md) for:
 
 ---
 
+## Sponsor
+
+Sponsoring Agent Code Context helps maintain the specification and its tooling. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## License
 
 MIT License — see [LICENSE](./LICENSE) for details.
