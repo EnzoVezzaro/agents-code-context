@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - '.github/agentix-analytics/**'
       - 'package.json'
       - 'scripts/**'
       - '.github/workflows/pages.yml'
@@ -36,6 +37,11 @@ jobs:
       - name: Build site
         working-directory: docs
         run: npm run build
+      - name: Prepare optional web analytics in the Pages artifact
+        env:
+          AGENTIX_POSTHOG_PROJECT_TOKEN: ${{ vars.AGENTIX_POSTHOG_PROJECT_TOKEN }}
+        run: node .github/agentix-analytics/build.mjs docs/.vitepress/dist
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
