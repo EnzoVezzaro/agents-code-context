@@ -192,7 +192,7 @@ onMounted(() => {
           </div>
           <div class="cap">
             <h3><span class="mark">◆</span>Private by default</h3>
-            <p>No telemetry, no uploads, no scripts run. Safe on repositories you don't fully trust — offline, and quietly so.</p>
+            <p>The CLI sends no telemetry, uploads nothing, and runs no repository scripts. It stays offline, even on repositories you don't fully trust.</p>
           </div>
         </div>
       </div>
@@ -527,7 +527,7 @@ Discovered:
         <div class="section-head">
           <div class="label">open source</div>
           <h2>Open source, from day one.</h2>
-          <p>Everything lives on GitHub and npm — MIT licensed, no telemetry, no lock-in.</p>
+          <p>Everything lives on GitHub and npm: MIT licensed, no CLI telemetry, no lock-in.</p>
         </div>
         <div class="github-grid">
           <article class="gh-card">
